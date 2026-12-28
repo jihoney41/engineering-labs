@@ -1,0 +1,188 @@
+{
+	"Room": "EL",
+	"Version": "1.8.5",
+	"CCUniqIDCount": 7,
+	"LGrpIDCount": 8,
+	"CCELAtom": [
+		{
+			"ELID": 1202,
+			"ELuniqID": 1,
+			"ELName": "",
+			"ELPos": [ -90, -380 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1100,
+			"ELuniqID": 2,
+			"ELName": "PB",
+			"ELPinNum": [
+				"-",
+				"-"
+			],
+			"ELProperty": [
+				"-1"
+			],
+			"ELPos": [ 90, -140 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1013,
+			"ELuniqID": 3,
+			"ELName": "X",
+			"ELPinNum": [
+				"2",
+				"7"
+			],
+			"ELProperty": [
+				"1"
+			],
+			"ELPos": [ 90, -10 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1102,
+			"ELuniqID": 4,
+			"ELName": "X",
+			"ELPinNum": [
+				"1",
+				"1"
+			],
+			"ELProperty": [
+				"0",
+				"-1"
+			],
+			"ELPos": [ 200, -150 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1020,
+			"ELuniqID": 5,
+			"ELName": "RL",
+			"ELPinNum": [
+				"-",
+				"-"
+			],
+			"ELProperty": [
+				"0"
+			],
+			"ELPos": [ 200, -20 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 99,
+			"ELuniqID": 6,
+			"ELName": "",
+			"ELPos": [ 90, 40 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 99,
+			"ELuniqID": 7,
+			"ELName": "",
+			"ELPos": [ 90, -270 ],
+			"ELRot": 0
+		}
+	],
+	"ELLine": [
+		{
+			"ELLGrpID": 1,
+			"ELStaEndSymID": [ 1202, 99 ],
+			"ELStaEndSymUniqID": [ 1, 7 ],
+			"ELStaEndFitID": [ 0, 0 ],
+			"ELLinePath": [
+				[ -150, -380 ],
+				[ -150, -270 ],
+				[ 90, -270 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 5 ]
+		},
+		{
+			"ELLGrpID": 2,
+			"ELStaEndSymID": [ 1100, 1013 ],
+			"ELStaEndSymUniqID": [ 2, 3 ],
+			"ELStaEndFitID": [ 1, 0 ],
+			"ELLinePath": [
+				[ 90, -120 ],
+				[ 90, -30 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 5 ]
+		},
+		{
+			"ELLGrpID": 3,
+			"ELStaEndSymID": [ 1202, 99 ],
+			"ELStaEndSymUniqID": [ 1, 6 ],
+			"ELStaEndFitID": [ 1, 0 ],
+			"ELLinePath": [
+				[ -70, -380 ],
+				[ -70, 40 ],
+				[ 90, 40 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 5 ]
+		},
+		{
+			"ELLGrpID": 4,
+			"ELStaEndSymID": [ 99, 1013 ],
+			"ELStaEndSymUniqID": [ 6, 3 ],
+			"ELStaEndFitID": [ 0, 1 ],
+			"ELLinePath": [
+				[ 90, 40 ],
+				[ 90, 10 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		},
+		{
+			"ELLGrpID": 5,
+			"ELStaEndSymID": [ 1020, 99 ],
+			"ELStaEndSymUniqID": [ 5, 6 ],
+			"ELStaEndFitID": [ 1, 0 ],
+			"ELLinePath": [
+				[ 200, 0 ],
+				[ 200, 40 ],
+				[ 90, 40 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		},
+		{
+			"ELLGrpID": 6,
+			"ELStaEndSymID": [ 99, 1100 ],
+			"ELStaEndSymUniqID": [ 7, 2 ],
+			"ELStaEndFitID": [ 0, 0 ],
+			"ELLinePath": [
+				[ 90, -270 ],
+				[ 90, -160 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		},
+		{
+			"ELLGrpID": 7,
+			"ELStaEndSymID": [ 1102, 99 ],
+			"ELStaEndSymUniqID": [ 4, 7 ],
+			"ELStaEndFitID": [ 0, 0 ],
+			"ELLinePath": [
+				[ 200, -170 ],
+				[ 200, -270 ],
+				[ 90, -270 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		},
+		{
+			"ELLGrpID": 8,
+			"ELStaEndSymID": [ 1102, 1020 ],
+			"ELStaEndSymUniqID": [ 4, 5 ],
+			"ELStaEndFitID": [ 1, 0 ],
+			"ELLinePath": [
+				[ 200, -130 ],
+				[ 200, -40 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		}
+	]
+}

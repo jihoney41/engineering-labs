@@ -1,0 +1,85 @@
+{
+	"Room": "EL",
+	"Version": "1.8.5",
+	"CCUniqIDCount": 3,
+	"LGrpIDCount": 9,
+	"CCELAtom": [
+		{
+			"ELID": 1202,
+			"ELuniqID": 1,
+			"ELName": "",
+			"ELPos": [ -410, -370 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1100,
+			"ELuniqID": 2,
+			"ELName": "PB",
+			"ELPinNum": [
+				"-",
+				"-"
+			],
+			"ELProperty": [
+				"-1"
+			],
+			"ELPos": [ -250, -150 ],
+			"ELRot": 0
+		},
+		{
+			"ELID": 1020,
+			"ELuniqID": 3,
+			"ELName": "RL",
+			"ELPinNum": [
+				"-",
+				"-"
+			],
+			"ELProperty": [
+				"0"
+			],
+			"ELPos": [ -250, 20 ],
+			"ELRot": 0
+		}
+	],
+	"ELLine": [
+		{
+			"ELLGrpID": 3,
+			"ELStaEndSymID": [ 1100, 1020 ],
+			"ELStaEndSymUniqID": [ 2, 3 ],
+			"ELStaEndFitID": [ 1, 0 ],
+			"ELLinePath": [
+				[ -250, -130 ],
+				[ -250, 0 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 5 ]
+		},
+		{
+			"ELLGrpID": 8,
+			"ELStaEndSymID": [ 1202, 1020 ],
+			"ELStaEndSymUniqID": [ 1, 3 ],
+			"ELStaEndFitID": [ 1, 1 ],
+			"ELLinePath": [
+				[ -390, -370 ],
+				[ -390, 70 ],
+				[ -250, 70 ],
+				[ -250, 40 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		},
+		{
+			"ELLGrpID": 9,
+			"ELStaEndSymID": [ 1202, 1100 ],
+			"ELStaEndSymUniqID": [ 1, 2 ],
+			"ELStaEndFitID": [ 0, 0 ],
+			"ELLinePath": [
+				[ -470, -370 ],
+				[ -470, -270 ],
+				[ -250, -270 ],
+				[ -250, -170 ]
+			],
+			"ELLinkMode": 0,
+			"ELLinkProper": [ 0 ]
+		}
+	]
+}
